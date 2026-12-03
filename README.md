@@ -83,4 +83,6 @@
 > **免责与许可声明**：
 > - 本仓库仅包含独立前端/后端工作台代码及筛选后的全年龄索引，不托管任何第三方图片二进制文件，远端图库素材版权均归对应原作者所有；如原作者希望移除对应链接，欢迎提交 Issue，我们将第一时间配合处理。
 > - 本项目独立程序代码基于 [MIT License](LICENSE) 开源。
+>
+> **配套工作流整合包**：如需将本项目与 [ComfyUI-Wan-Action-Pro](https://github.com/gonewiththesakura-creator/ComfyUI-Wan-Action-Pro)（12G 显存 Wan 2.2 动作迁移修复工作流）直接打包带走并获取《12G 显存实战调优指南》，可访问 [爱发电实战整合包](https://afdian.com/item/20a7e1dcef0011f1950f525400c8052f) 支持项目维护。
 
