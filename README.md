@@ -84,5 +84,7 @@
 > - 本仓库仅包含独立前端/后端工作台代码及筛选后的全年龄索引，不托管任何第三方图片二进制文件，远端图库素材版权均归对应原作者所有；如原作者希望移除对应链接，欢迎提交 Issue，我们将第一时间配合处理。
 > - 本项目独立程序代码基于 [MIT License](LICENSE) 开源。
 >
-> **配套工作流整合包**：如需将本项目与 [ComfyUI-Wan-Action-Pro](https://github.com/gonewiththesakura-creator/ComfyUI-Wan-Action-Pro)（12G 显存 Wan 2.2 动作迁移修复工作流）直接打包带走并获取《12G 显存实战调优指南》，可访问 [爱发电实战整合包](https://afdian.com/item/20a7e1dcef0011f1950f525400c8052f) 支持项目维护。
+> **配套工作流整合包与免费在线体检**：
+> - 🌐 如需在浏览器一键排查 ComfyUI / Wan 2.2 工作流断链、帧数错位或 12G 爆显存原因，可直接使用免费在线工具：[ComfyUI-Doctor Online](https://gonewiththesakura-creator.github.io/comfyui-doctor/)（纯本地解析不上传）。
+> - 📦 如需将本项目与 [ComfyUI-Wan-Action-Pro](https://github.com/gonewiththesakura-creator/ComfyUI-Wan-Action-Pro)（12G 显存 Wan 2.2 修复工作流）及《12G 显存实战调优指南》一键打包带走，可访问 [爱发电实战整合包（¥39）](https://afdian.com/item/20a7e1dcef0011f1950f525400c8052f) 或 [ComfyUI-Doctor 12G 排坑包（¥9.90 起）](https://afdian.com/item/5099d848ef1c11f1931d525400c8052f) 支持项目维护。
 
